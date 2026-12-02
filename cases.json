@@ -1,10 +1,19 @@
 {
-  "updated": "2026-12-01T00:08:03+00:00",
+  "updated": "2026-12-02T09:07:12+00:00",
   "source": "https://www.supremecourt.gov/oral_arguments/argument_audio.aspx",
   "terms": [
     {
       "term": 2026,
       "cases": [
+        {
+          "docket": "25-246",
+          "name": "Jouppi v. Alaska",
+          "date": "2026-12-01",
+          "page": "https://www.supremecourt.gov/oral_arguments/audio/2026/25-246",
+          "audio": "https://www.supremecourt.gov/media/audio/mp3files/25-246.mp3",
+          "transcript": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-246_8n59.pdf",
+          "checked": true
+        },
         {
           "docket": "25-842",
           "name": "Wassily v. Blanche, Att’y Gen.",
