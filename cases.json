@@ -1,10 +1,19 @@
 {
-  "updated": "2026-12-03T13:33:09+00:00",
+  "updated": "2026-12-08T01:31:33+00:00",
   "source": "https://www.supremecourt.gov/oral_arguments/argument_audio.aspx",
   "terms": [
     {
       "term": 2026,
       "cases": [
+        {
+          "docket": "25-840",
+          "name": "International Partners for Ethical Care, Inc. v. Ferguson",
+          "date": "2026-12-07",
+          "page": "https://www.supremecourt.gov/oral_arguments/audio/2026/25-840",
+          "audio": "https://www.supremecourt.gov/media/audio/mp3files/25-840.mp3",
+          "transcript": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-840_9olb.pdf",
+          "checked": true
+        },
         {
           "docket": "25-238",
           "name": "Viramontes v. Cook County",
