@@ -1,10 +1,19 @@
 {
-  "updated": "2026-12-08T01:31:33+00:00",
+  "updated": "2026-12-08T22:27:16+00:00",
   "source": "https://www.supremecourt.gov/oral_arguments/argument_audio.aspx",
   "terms": [
     {
       "term": 2026,
       "cases": [
+        {
+          "docket": "25-1017",
+          "name": "Republican National Committee v. Mi Familia Vota",
+          "date": "2026-12-08",
+          "page": "https://www.supremecourt.gov/oral_arguments/audio/2026/25-1017",
+          "audio": "https://www.supremecourt.gov/media/audio/mp3files/25-1017.mp3",
+          "transcript": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-1017_1bo2.pdf",
+          "checked": true
+        },
         {
           "docket": "25-840",
           "name": "International Partners for Ethical Care, Inc. v. Ferguson",
