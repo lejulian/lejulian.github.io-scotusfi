@@ -1,10 +1,28 @@
 {
-  "updated": "2026-12-08T22:27:16+00:00",
+  "updated": "2026-12-10T01:33:27+00:00",
   "source": "https://www.supremecourt.gov/oral_arguments/argument_audio.aspx",
   "terms": [
     {
       "term": 2026,
       "cases": [
+        {
+          "docket": "26-426",
+          "name": "Dept. of Homeland Security v. D. V. D.",
+          "date": "2026-12-09",
+          "page": "https://www.supremecourt.gov/oral_arguments/audio/2026/26-426",
+          "audio": "https://www.supremecourt.gov/media/audio/mp3files/26-426.mp3",
+          "transcript": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/26-426_g2bh.pdf",
+          "checked": true
+        },
+        {
+          "docket": "25-965",
+          "name": "Grand v. City of University Heights",
+          "date": "2026-12-09",
+          "page": "https://www.supremecourt.gov/oral_arguments/audio/2026/25-965",
+          "audio": "https://www.supremecourt.gov/media/audio/mp3files/25-965.mp3",
+          "transcript": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-965_8m59.pdf",
+          "checked": true
+        },
         {
           "docket": "25-1017",
           "name": "Republican National Committee v. Mi Familia Vota",
